@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Pizza",
+      "image": "/img/Pizza.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "Burger",
+      "image": "/img/Burger.jpeg"
+    },
+    {
+      "id": "3",
+      "name": "Biryani",
+      "image": "/img/Biryani_2.jpeg"
+    },
+    {
+      "id": "4",
+      "name": "Cakes",
+      "image": "/img/Cakes.jpeg"
+    },
+    {
+      "id": "5",
+      "name": "Chinese",
+      "image": "/img/Chinese.jpeg"
+    },
+    {
+      "id": "6",
+      "name": "Chole Bature",
+      "image": "/img/Chole_Bature.jpeg"
+    },
+    {
+      "id": "7",
+      "name": "Dosa",
+      "image": "/img/Dosa.jpeg"
+    },
+    {
+      "id": "8",
+      "name": "Gulab Jamun",
+      "image": "/img/Gulab_Jamun.jpeg"
+    },
+    {
+      "id": "9",
+      "name": "Ice_Creams",
+      "image": "/img/Ice_Creams.jpeg"
+    },
+    {
+      "id": "10",
+      "name": "Idli",
+      "image": "/img/Idli.jpeg"
+    },
+    {
+      "id": "11",
+      "name": "Khichdi",
+      "image": "/img/Khichdi.jpeg"
+    },
+    {
+      "id": "12",
+      "name": "Noodles",
+      "image": "/img/Noodles.jpeg"
+    },
+    {
+      "id": "13",
+      "name": "North Indian",
+      "image": "/img/North_Indian_4.jpeg"
+    },
+    {
+      "id": "14",
+      "name": "Paratha",
+      "image": "/img/Paratha.jpeg"
+    },
+    {
+      "id": "15",
+      "name": "Pasta",
+      "image": "/img/Pasta.jpeg"
+    },
+    {
+      "id": "16",
+      "name": "Poori",
+      "image": "/img/Poori.jpeg"
+    },
+    {
+      "id": "17",
+      "name": "Pure Veg",
+      "image": "/img/Pure_Veg.jpeg"
+    },
+    {
+      "id": "18",
+      "name": "Salad",
+      "image": "/img/Salad.jpeg"
+    },
+    {
+      "id": "19",
+      "name": "South_Indian",
+      "image": "/img/South_Indian_4.jpeg"
+    }
+]
+}
+

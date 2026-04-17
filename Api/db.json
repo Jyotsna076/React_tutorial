@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Jyotsna",
+      "role": "Frontend Developer"
+    },
+    {
+      "id": 2,
+      "name": "Aman",
+      "role": "Backend Developer"
+    }
+  ]
+}
